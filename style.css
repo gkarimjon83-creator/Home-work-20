@@ -161,6 +161,19 @@ a{
     width: 140px;
 }
 
+.a{
+    color: #000;
+}
+
+.div28{
+    margin-top: 40px;
+    background-color: rgb(235, 235, 235);
+    padding: 70px;
+    display: flex;
+    justify-content: center;
+
+}
+
 .input{
     margin-left: 350px;
     width: 400px;
