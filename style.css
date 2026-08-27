@@ -57,3 +57,34 @@ a{
     background-position: center;
 }
 
+.div5{
+    margin-left: 300px;
+    width: 600px ;
+}
+.div6{
+    margin: 10px;
+}
+
+.img{
+    width: 600px;
+}
+
+.div7{
+    margin: 10px;
+    padding: 5px;
+    background-color: rgb(247, 247, 247);
+}
+
+.div10{
+    text-align: center;
+    margin: 50px 200px;
+    background-color: black;
+    color: white;
+    display: inline-block;
+    padding: 5px 20px;
+}
+
+.div8{
+    margin: 20px 0px;
+}
+
